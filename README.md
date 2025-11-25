@@ -2,15 +2,10 @@
 
 Paises do Mundo.
 
-## Getting Started
+## Detalhes
 
-This project is a starting point for a Flutter application.
+Usando primeira API sugerida no enunciado.
+Pasta APKs contendo APK de Release pronta para instalar no device (não tenho dispositivo físico para testar)
+Contudo, deve funcionar considerando que a permissão de acesso a internet foi concedida no AndroidManifest.xml
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
